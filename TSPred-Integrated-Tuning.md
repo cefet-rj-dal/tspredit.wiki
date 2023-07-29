@@ -18,7 +18,7 @@ You can install the stable version of TSPredIT from CRAN with:
 install.packages("tspredit")
 ```
 
-You can install the development version of TSPredIT from [GitHub](https://github.com/cefet-rj-dal/tspredit) with:
+You can install the development version of TSPredIT from GitHub [https://github.com/cefet-rj-dal/tspredit](https://github.com/cefet-rj-dal/tspredit) with:
 
 ``` r
 library(devtools)
@@ -32,8 +32,6 @@ The TSPredIT examples are made available at:
 
 The TSPredIT is built on top of DAL Toolbox. Documentation of DAL Toolbox is made available at:
 <https://cefet-rj-dal.github.io/daltoolbox/>
-
-
 
 ```{r example}
 library(tspredit)
