@@ -1,4 +1,4 @@
-# <img src='https://raw.githubusercontent.com/cefet-rj-dal/tspredit/master/inst/logo.png' align='centre' height='125' width='125'/> TSPredIT
+# <img src='https://raw.githubusercontent.com/cefet-rj-dal/tspredit/master/inst/logo.png' align='centre' height='125' width='125'/> TSPred Integrated Tuning
 
 <!-- badges: start -->
 ![GitHub Repo stars](https://img.shields.io/github/stars/cefet-rj-dal/tspredit?logo=Github)
@@ -39,5 +39,5 @@ The TSPredIT is built on top of DAL Toolbox. Documentation of DAL Toolbox is mad
 library(tspredit)
 ```
 
-## Bugs and New features request
+## Bugs and new features request
 <https://github.com/cefet-rj-dal/tspredit/issues>
