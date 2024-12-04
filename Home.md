@@ -7,6 +7,8 @@
 
 The Time Series Prediction with Integrated Tuning (TSPredIT) is based on DAL Toolbox with integrated hyperparameter optimization combining machine learning and data preprocessing. It also contains time series outliers removal, data augmentation, ensemble models, and a more flexible workflow design for Data Analytics tasks.
 
+The TSPredIT also has a broad set of time series filtering methods. 
+
 ## Installation
 
 The latest version of TSPredIT at CRAN is available at:
@@ -28,7 +30,7 @@ devtools::install_github("cefet-rj-dal/tspredit", force=TRUE, upgrade="never")
 ## Examples
 
 The TSPredIT examples are made available at:
-<https://nbviewer.org/github/cefet-rj-dal/tspredit/tree/main/examples>
+<https://github.com/cefet-rj-dal/tspredit/tree/main/examples>
 
 The TSPredIT is built on top of DAL Toolbox. Documentation of DAL Toolbox is made available at:
 <https://cefet-rj-dal.github.io/daltoolbox/>
