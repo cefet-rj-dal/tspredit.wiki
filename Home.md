@@ -5,9 +5,7 @@
 ![GitHub Repo stars](https://cranlogs.r-pkg.org/badges/tspredit)
 <!-- badges: end -->
 
-The Time Series Prediction with Integrated Tuning (TSPredIT) is based on DAL Toolbox with integrated hyperparameter optimization combining machine learning and data preprocessing. It also contains time series outliers removal, data augmentation, ensemble models, and a more flexible workflow design for Data Analytics tasks.
-
-The TSPredIT also has a broad set of time series filtering methods. 
+The Time Series Prediction with Integrated Tuning (TSPredIT) is based on DAL Toolbox with integrated hyperparameter optimization combining machine learning and data preprocessing. It also contains time series outliers removal, data augmentation, time series filtering, ensemble models, and a more flexible workflow design for Data Analytics tasks.
 
 ## Installation
 
