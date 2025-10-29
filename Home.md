@@ -27,8 +27,12 @@ devtools::install_github("cefet-rj-dal/tspredit", force=TRUE, upgrade="never")
 
 ## Examples
 
-The TSPredIT examples are made available at:
-<https://github.com/cefet-rj-dal/tspredit/tree/main/examples>
+- [Time Series
+  examples](https://github.com/cefet-rj-dal/tspredit/tree/main/examples/timeseries)
+- [Augmentation
+  examples](https://github.com/cefet-rj-dal/tspredit/tree/main/examples/augment)
+- [Filter
+  examples](https://github.com/cefet-rj-dal/tspredit/tree/main/examples/filter)
 
 The TSPredIT is built on top of DAL Toolbox. Documentation of DAL Toolbox is made available at:
 <https://cefet-rj-dal.github.io/daltoolbox/>
